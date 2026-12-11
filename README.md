@@ -25,12 +25,12 @@
 
 ## 安装
 
-1. 下载本仓库（Code → Download ZIP）或 `git clone`
+1. 下载本仓库（Code → Download ZIP）或 `git clone`，下载后解压
 2. 打开扩展管理页
    - Chrome → `chrome://extensions`
    - Edge → `edge://extensions`
 3. 右上角打开「开发者模式 / 开发人员模式」
-4. 点「加载已解压的扩展程序」，选中本仓库根目录
+4. 点「加载已解压的扩展程序」，选中那个解压出来的文件夹本身（就是里面直接能看到 manifest.json 的那一层）
 5. 工具栏出现蓝色图标即成功
 
 要求 Chromium 111+（读取代码编辑器内容需要）。
