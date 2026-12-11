@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "在线作业题目抓取器",
+  "version": "1.45.0",
+  "description": "抓取内网「在线作业」题目（题干/选项/代码），支持按题号批量抓取、导出 JSON / Markdown，并提供 DeepSeek 解答与 C 语言补习（考点/句式/原理/坑）。",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://api.deepseek.com/*"
+  ],
+  "action": {
+    "default_title": "题目抓取器",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
